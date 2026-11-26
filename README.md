@@ -1,0 +1,3 @@
+# palladinotelemetria
+
+rafaelpalladino@gmail.com
